@@ -1,16 +1,49 @@
-# React + Vite
+# 🇯🇴 Nextoria – Jordan University Guide
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Nextoria** is a web-based university guidance platform designed to help high school students in Jordan make informed decisions about their future academic paths.
 
-Currently, two official plugins are available:
+The platform provides organized information about Jordanian public universities and their academic programs, helping students explore available majors and compare them based on their academic grades, admission requirements, tuition fees, study difficulty, and career opportunities.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Key Features
 
-## React Compiler
+- **University & Major Exploration:** Browse academic majors offered by Jordanian public universities.
+- **Admission Guidance:** Explore historical competitive admission averages and estimated admission requirements.
+- **Personalized Recommendations:** Get major recommendations based on academic information and grades.
+- **Tuition Comparison:** Compare credit-hour fees and estimated study costs for different majors.
+- **Major Comparison:** Evaluate majors based on practical training, study difficulty, and job market indicators.
+- **AI-Powered Guidance:** Utilize machine learning capabilities to support the major recommendation process.
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+## 🛠️ Technologies Used
 
-## Expanding the ESLint configuration
+- **Frontend:** React.js, Vite, JavaScript
+- **Backend:** Python, Django
+- **Machine Learning:** Python, Pickle (.pkl)
+- **Styling:** CSS / Bootstrap
+- **Deployment:** Vercel (Frontend)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🎯 Project Goal
+
+The main goal of Nextoria is to simplify the university selection process for Jordanian high school students by bringing important academic information together in one platform and helping them make more informed decisions about their university future.
+
+## 🚀 Getting Started
+
+### Frontend Setup
+
+```bash
+npm install
+npm run dev
+```
+
+### Backend Setup
+
+```bash
+cd backend
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+python manage.py runserver
+```
+
+## 🇯🇴 Supported Universities
+
+The platform includes data about 10 Jordanian public universities, providing students with a centralized guide to explore their academic opportunities.
