@@ -1841,6 +1841,9 @@ function Footer() {
   );
 }
 
+
+
+
 function Chatbot() {
   const { darkMode, t, lang } = useAppContext();
   const [isOpen, setIsOpen] = useState(false);
@@ -1890,6 +1893,10 @@ function Chatbot() {
       focusInput();
     }
   };
+
+
+
+
 
   return (
     <>
@@ -1958,6 +1965,8 @@ function Chatbot() {
             <div ref={messagesEndRef} />
           </div>
 
+
+
           {/* Input */}
           <div className={`card-footer ${darkMode ? 'bg-secondary' : ''}`}>
             <div className="input-group">
@@ -1979,6 +1988,8 @@ function Chatbot() {
                   }
                 }}
               />
+
+              
               <button onClick={handleSend} disabled={isTyping} className="btn btn-danger align-self-end">{t('chat_send')}</button>
             </div>
           </div>
@@ -1987,4 +1998,3 @@ function Chatbot() {
     </>
   );
 }
-
